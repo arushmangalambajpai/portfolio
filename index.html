@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arush Mangalam Bajpai — Building Intelligent Systems, From Silicon to Software</title>
+<meta name="description" content="Arush Mangalam Bajpai — Electrical &amp; Electronics Engineering student at BITS Pilani working across embedded systems, hardware security, digital design, analog computing and machine learning.">
+<meta property="og:title" content="Arush Mangalam Bajpai — Building Intelligent Systems, From Silicon to Software">
+<meta property="og:description" content="Portfolio of engineering work spanning embedded systems, hardware security, digital design, analog computing and machine learning.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230A0A0C%22/><path d=%22M20 70 L38 30 L50 55 L62 25 L80 70%22 stroke=%22%232E6FF2%22 stroke-width=%226%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/><circle cx=%2238%22 cy=%2230%22 r=%225%22 fill=%22%23A8192E%22/><circle cx=%2262%22 cy=%2225%22 r=%225%22 fill=%22%233FD8E0%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader" aria-hidden="true">
+  <svg id="loader-mark" viewBox="0 0 160 160" width="120" height="120">
+    <path id="loader-path" d="M30 110 L58 46 L78 88 L100 38 L128 110" fill="none" stroke="#2E6FF2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="loader-node-1" cx="58" cy="46" r="0" fill="#A8192E"/>
+    <circle id="loader-node-2" cx="78" cy="88" r="0" fill="#3FD8E0"/>
+    <circle id="loader-node-3" cx="100" cy="38" r="0" fill="#A8192E"/>
+  </svg>
+  <div id="loader-label">INITIALIZING<span id="loader-dots">...</span></div>
+</div>
+
+<!-- ================= AMBIENT LAYERS ================= -->
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div id="cursor-glow" aria-hidden="true"></div>
+<div id="progress-bar" role="progressbar" aria-hidden="true"><div id="progress-fill"></div></div>
+
+<!-- ================= NAV ================= -->
+<nav id="site-nav" aria-label="Primary">
+  <a href="#top" class="nav-mark" aria-label="Home">AMB</a>
+  <button id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul id="nav-links">
+    <li><a href="#about" data-nav>About</a></li>
+    <li><a href="#skills" data-nav>Skills</a></li>
+    <li><a href="#experience" data-nav>Experience</a></li>
+    <li><a href="#projects" data-nav>Projects</a></li>
+    <li><a href="#timeline" data-nav>Timeline</a></li>
+    <li><a href="#leadership" data-nav>Leadership</a></li>
+    <li><a href="#contact" data-nav>Contact</a></li>
+  </ul>
+</nav>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section id="hero">
+    <div class="hero-inner">
+      <p class="eyebrow reveal">Electrical &amp; Electronics Engineering — BITS Pilani</p>
+      <h1 class="hero-name reveal">
+        <span class="line" data-text="ARUSH MANGALAM">ARUSH MANGALAM</span>
+        <span class="line" data-text="BAJPAI">BAJPAI</span>
+      </h1>
+      <p class="hero-statement reveal">Building Intelligent Systems —<br>From Silicon to Software</p>
+      <p class="hero-type reveal">
+        <span class="type-prefix">Working in</span>
+        <span id="typewriter" aria-live="polite"></span><span class="type-cursor" aria-hidden="true">|</span>
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary magnetic" href="Arush_Placement_ET.pdf" target="_blank" rel="noopener">
+          <span>Resume</span>
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://github.com/arushmangalambajpai" target="_blank" rel="noopener">
+          <span>GitHub</span>
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://linkedin.com/in/arushmangalambajpai" target="_blank" rel="noopener">
+          <span>LinkedIn</span>
+        </a>
+        <a class="btn btn-ghost magnetic" href="mailto:f20230311@pilani.bits-pilani.ac.in">
+          <span>Email</span>
+        </a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span class="scroll-cue-track"><span class="scroll-cue-dot"></span></span>
+      <span class="scroll-cue-label">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="section-inner about-grid">
+    
+        <div class="about-photo reveal">
+            <img src="pofile.png" alt="Arush Mangalam Bajpai">
+        </div>
+      
+        <div class="about-content reveal">
+            <p class="section-label">About</p>
+        
+            <p class="about-text">
+                I'm an <strong>Electrical & Electronics Engineering undergraduate at BITS Pilani</strong> interested in building intelligent systems that bridge <strong>hardware and software</strong>. My work spans <strong>Embedded Systems, Digital Design, Machine Learning, Hardware Security, and Analog Computing</strong>, with a focus on designing reliable and efficient engineering solutions.
+                <br><br>
+                Through research internships and technical projects, I've worked on <strong>TPM-based security, embedded system supervision, analog circuit characterization, and applied machine learning</strong>. I'm currently seeking opportunities in <strong>Embedded Systems, Digital Design, Computer Architecture, Hardware Security, and Applied AI</strong>, where I can contribute to building next-generation computing systems.
+            </p>
+          
+            <div class="about-highlights">
+                <span>📍 BITS Pilani</span>
+                <span>⚡ Embedded Systems</span>
+                <span>🧠 Machine Learning</span>
+                <span>🔒 Hardware Security</span>
+                <span>📡 Digital Design</span>
+            </div>
+          
+        </div>
+      
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="section-inner">
+      <p class="section-label reveal">Skills</p>
+      <div class="skills-groups">
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Programming</h3>
+          <div class="capsule-row" data-capsules="Python,C,Embedded C,Java,MATLAB"></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">AI &amp; ML</h3>
+          <div class="capsule-row" data-capsules="TensorFlow,Scikit-learn,Gemini API,NumPy,Pandas"></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Embedded &amp; Digital</h3>
+          <div class="capsule-row" data-capsules="MSP430,SPI,UART,I²C,TPM 2.0,Secure Boot,Embedded Linux,RTL,Verilog,FSM,GTKWave,Icarus Verilog"></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Hardware &amp; Analog</h3>
+          <div class="capsule-row" data-capsules="KiCad,LTspice,Cadence Virtuoso,PyLTSpice"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section">
+    <div class="section-inner">
+      <p class="section-label reveal">Experience</p>
+      <div class="exp-list">
+        <article class="exp-card reveal">
+          <div class="exp-head">
+            <div>
+              <h3>Research Intern</h3>
+              <p class="exp-org">Defence Research &amp; Development Organisation (DRDO), Govt. of India</p>
+            </div>
+            <span class="exp-date">Jun 2026 – Jul 2026</span>
+          </div>
+          <ul class="exp-points">
+            <li>Implemented TPM 2.0 measured boot on a Raspberry Pi 4 using U-Boot and Embedded Linux.</li>
+            <li>Analyzed 3,200+ TPM–SPI transactions, PCR extensions and TPM event logs during secure boot.</li>
+            <li>Validated the measured boot chain by correlating TPM commands, SPI transactions, PCR extensions and event logs.</li>
+          </ul>
+          <span class="lor-badge">Letter of Recommendation Available</span>
+        </article>
+        <article class="exp-card reveal">
+          <div class="exp-head">
+            <div>
+              <h3>Summer Intern</h3>
+              <p class="exp-org">Ministry of Electronics &amp; Information Technology (MeitY)</p>
+            </div>
+            <span class="exp-date">May 2025 – Jul 2025</span>
+          </div>
+          <ul class="exp-points">
+            <li>Predicted startup ecosystem growth across 75+ UP districts using a Random Forest model over 14 socio-economic features.</li>
+            <li>Identified 20+ high-potential Tier‑2/3 districts to guide MeitY policy on incubators and digital outreach.</li>
+          </ul>
+          <span class="lor-badge">Letter of Recommendation Available</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <p class="section-label reveal">Projects</p>
+      <div class="projects-tabs reveal" role="tablist" aria-label="Project category">
+        <button class="ptab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="ptab" data-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
+        <button class="ptab" data-filter="embedded" role="tab" aria-selected="false">Embedded Systems</button>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= TIMELINE ================= -->
+  <section id="timeline" class="section">
+    <div class="section-inner">
+      <p class="section-label reveal">Timeline</p>
+      <div class="htimeline reveal" id="htimeline"></div>
+    </div>
+  </section>
+
+  <!-- ================= LEADERSHIP ================= -->
+  <section id="leadership" class="section">
+    <div class="section-inner">
+      <p class="section-label reveal">Leadership &amp; Recognition</p>
+      <div class="leadership-grid">
+        <article class="lead-card reveal">
+          <span class="lead-kicker">President</span>
+          <h3>Nirmaan — BITS Pilani Chapter</h3>
+          <p>Led a 200+ member organization executing 50+ initiatives across 11 social-impact projects; raised and managed ₹13L+ for scholarships, infrastructure and community programs.</p>
+          <span class="lead-date">May 2025 – Apr 2026</span>
+        </article>
+        <article class="lead-card reveal">
+          <span class="lead-kicker">Member, Electrical &amp; Power Subsystem</span>
+          <h3>Team Anant — BITS Pilani</h3>
+          <p>Developed CubeSat PC/104 pin mapping and subsystem interface architecture; designed the EPS with MPPT, current/voltage sensing and power distribution; wrote MSP430 firmware for power management and telemetry.</p>
+          <span class="lead-date">Apr 2024 – Dec 2025</span>
+        </article>
+        <article class="lead-card reveal">
+          <span class="lead-kicker">Scholarship</span>
+          <h3>Merit Cum Need Scholarship</h3>
+          <p>Awarded the institute's Merit Cum Need Scholarship for the majority of semesters.</p>
+          <span class="lead-date">May 2025</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="section-inner contact-grid">
+      <p class="section-label reveal">Contact</p>
+      <h2 class="contact-heading reveal">Let's build something at the edge of hardware and intelligence.</h2>
+      <div class="contact-links reveal">
+        <a class="contact-link magnetic" href="mailto:f20230311@pilani.bits-pilani.ac.in">Email <span>f20230311@pilani.bits-pilani.ac.in</span></a>
+        <a class="contact-link magnetic" href="https://github.com/arushmangalambajpai" target="_blank" rel="noopener">GitHub <span>github.com/arushmangalambajpai</span></a>
+        <a class="contact-link magnetic" href="https://linkedin.com/in/arushmangalambajpai" target="_blank" rel="noopener">LinkedIn <span>Connect</span></a>
+        <a class="contact-link magnetic" href="Arush_Placement_ET.pdf" target="_blank" rel="noopener">Resume <span>Download PDF</span></a>
+      </div>
+      <p class="contact-location reveal">BITS Pilani, Rajasthan, India</p>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer">
+  <p>Designed &amp; Developed by <span>Arush Mangalam Bajpai</span></p>
+</footer>
+
+<!-- ================= PROJECT MODAL ================= -->
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+  <div id="modal-panel">
+    <button id="modal-close" aria-label="Close project details">&times;</button>
+    <button id="modal-prev" class="modal-nav-btn" aria-label="Previous project">&larr;</button>
+    <button id="modal-next" class="modal-nav-btn" aria-label="Next project">&rarr;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
